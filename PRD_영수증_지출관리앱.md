@@ -1202,3 +1202,18 @@ export default api
 
 *Receipt Expense Tracker | PRD v1.2 | 본 문서는 프로그램 개요서 v1.0 기반으로 작성되었습니다.*
 *v1.1: 화면 디자인 & 스타일 가이드(섹션 10) 추가 | v1.2: 개발 일정 Phase별 세분화(섹션 13) 추가*
+
+---
+
+## 구현 변경 이력
+
+| 일시 | 작업 | 파일 |
+|------|------|------|
+| 2026-04-17 15:36:16 | Edit | `backend/routers/upload.py` |
+| 2026-04-17 15:53:43 | Write | `backend/services/ocr_service.py` |
+| 2026-04-17 16:13:53 | Write | `backend/services/storage_service.py` |
+| 2026-04-17 16:14:05 | Write | `backend/services/ocr_service.py` |
+| 2026-04-17 16:14:13 | Write | `backend/routers/upload.py` |
+| 2026-04-17 16:14:17 | Write | `backend/routers/expenses.py` |
+| 2026-04-17 16:14:20 | Write | `backend/routers/summary.py` |
+| 2026-04-17 16:20:43 | Edit | `backend/requirements.txt` |

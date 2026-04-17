@@ -133,3 +133,9 @@ VITE_API_BASE_URL=http://localhost:8000
 - **단일 사용자**: 인증 없음, 멀티유저 미지원.
 - **지원 언어**: 한국어·영어 영수증만 지원.
 - **테스트 이미지**: `images/` 디렉토리에 이마트, 스타벅스, CU, IKEA 등 실제 영수증 샘플과 PDF 포함. OCR 기능 검증에 활용.
+
+## Commit & Push 필수 지침
+- main branch commit 은 반드시 사용자의 동의를 받은 후 진행 해야 한다.
+- main branch Push 는 반드시 사용자의 동의를 받은 후 진행 해야 한다.
+- 이를 지키지 않으면 크게 혼난다.
+
